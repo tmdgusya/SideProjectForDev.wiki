@@ -6,7 +6,9 @@
 
 ## 기술 스택
 
-- Back-End : Django, MYSQL, AWS, Docker, Jenkins, Celery
+- Back-End : Spring, SpringDataJDBC, MYSQL, AWS, Docker, Jenkins, Celery 
+
+  - SpringDataJDBC 를 사용하는 만큼 DDD 를 이용한다.
 
 - Front-End : React, TypeScript, React-Query, Recoil
 
