@@ -9,6 +9,6 @@
 
 ### 도메인 분석
 
-- [도메인 분석 초안](ttps://github.com/tmdgusya/SideProjectForDev/wiki/%EB%8F%84%EB%A9%94%EC%9D%B8-%EB%B6%84%EC%84%9D)
+- [도메인 분석 초안](https://github.com/tmdgusya/SideProjectForDev/wiki/%EB%8F%84%EB%A9%94%EC%9D%B8-%EB%B6%84%EC%84%9D)
 
 - [스터디 추가 수정 삭제 서비스 도메인 그림 분석](https://github.com/tmdgusya/SideProjectForDev/wiki/%EC%8A%A4%ED%84%B0%EB%94%94-%EB%93%B1%EB%A1%9D-%EC%88%98%EC%A0%95-%EC%82%AD%EC%A0%9C-%EB%8F%84%EB%A9%94%EC%9D%B8)
