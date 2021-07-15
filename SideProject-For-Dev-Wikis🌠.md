@@ -11,6 +11,10 @@
 
 ![image](https://user-images.githubusercontent.com/57784077/125680478-841dfc04-eb54-49a3-a4c1-877290902e73.png)
 
+### 모델 설계
+
+[모델 설계](https://github.com/tmdgusya/SideProjectForDev/wiki/%EB%AA%A8%EB%8D%B8-%EC%84%A4%EA%B3%84)
+
 ### 도메인 분석
 
 - [도메인 분석 초안](https://github.com/tmdgusya/SideProjectForDev/wiki/%EB%8F%84%EB%A9%94%EC%9D%B8-%EB%B6%84%EC%84%9D)
