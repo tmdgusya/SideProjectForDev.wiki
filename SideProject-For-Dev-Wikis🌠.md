@@ -7,6 +7,10 @@
 - **동기 / 비동기**로 처리해야 할 부분은 무엇인지 생각해 보았습니다.
 - 서버 구조를 스케일아웃 및 관리를 쉽게 하기 위해서 **도커파일로 구성해서 docker-compose 로 배포하는 방식**으로 구성하였습니다.
 
+### 백엔드 구조 설계
+
+![image](https://user-images.githubusercontent.com/57784077/125680478-841dfc04-eb54-49a3-a4c1-877290902e73.png)
+
 ### 도메인 분석
 
 - [도메인 분석 초안](https://github.com/tmdgusya/SideProjectForDev/wiki/%EB%8F%84%EB%A9%94%EC%9D%B8-%EB%B6%84%EC%84%9D)
