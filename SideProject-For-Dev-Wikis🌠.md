@@ -13,7 +13,7 @@
 
 ### 모델 설계
 
-[모델 설계](https://github.com/tmdgusya/SideProjectForDev/wiki/%EB%AA%A8%EB%8D%B8-%EC%84%A4%EA%B3%84)
+- [모델 설계](https://github.com/tmdgusya/SideProjectForDev/wiki/%EB%AA%A8%EB%8D%B8-%EC%84%A4%EA%B3%84)
 
 ### 도메인 분석
 
