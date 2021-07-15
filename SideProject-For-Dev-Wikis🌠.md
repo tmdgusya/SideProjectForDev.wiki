@@ -34,3 +34,5 @@
 - [스터디 추가 수정 삭제 서비스 도메인 그림 분석](https://github.com/tmdgusya/SideProjectForDev/wiki/%EC%8A%A4%ED%84%B0%EB%94%94-%EB%93%B1%EB%A1%9D-%EC%88%98%EC%A0%95-%EC%82%AD%EC%A0%9C-%EB%8F%84%EB%A9%94%EC%9D%B8)
 
 - [스터드 참가 요청 도메인](https://github.com/tmdgusya/SideProjectForDev/wiki/%EC%9C%A0%EC%A0%80-%EC%8A%A4%ED%84%B0%EB%94%94-%EC%B0%B8%EA%B0%80-%EC%9A%94%EC%B2%AD-%EB%8F%84%EB%A9%94%EC%9D%B8)
+
+- [스터디 탈퇴 요청 도메인](https://github.com/tmdgusya/SideProjectForDev/wiki/%EC%8A%A4%ED%84%B0%EB%94%94-%ED%83%88%ED%87%B4-%EB%8F%84%EB%A9%94%EC%9D%B8-%EB%B6%84%EC%84%9D)
